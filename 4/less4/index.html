@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="controls">
+      <input type="text" id="searchInput" placeholder="Поиск товара..." />
+      <button id="searchBtn">Поиск</button>
+
+      <select id="priceSort">
+        <option value="">Без сортировки</option>
+        <option value="desc">Цена: больше → меньше</option>
+        <option value="asc">Цена: меньше → больше</option>
+      </select>
+    </div>
+    <header class="header">
+      <div class="container header-container">
+        <h2 class="header-title"><a href="./index.html">Shop</a></h2>
+        <a class="header-link" href="./pages/create/create.html">Create</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="cards">
+        <div class="container">
+          <div class="row"></div>
+        </div>
+      </section>
+    </main>
+
+    <script src="./main.js"></script>
+  </body>
+</html>

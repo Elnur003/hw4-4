@@ -1,0 +1,74 @@
+[
+  {
+    "id": "897ac1b1-c56f-444d-b46c-472e58c3d145",
+    "title": "1string",
+    "description": "string2",
+    "price": 0,
+    "image": null,
+    "status": "string"
+  },
+  {
+    "id": "82633998-0404-4509-8e01-9f1d45389e50",
+    "title": "new product",
+    "description": "good product",
+    "price": 100,
+    "image": "http://localhost:8000/images/images7b5c65f0-fc38-482f-827b-0e84a25ff871.jpg",
+    "status": "string"
+  },
+  {
+    "id": "5ca18667-88bc-4cce-94c3-13bee8f98236",
+    "title": "new product",
+    "description": "Готовые квартиры с ремонтом",
+    "price": 1299,
+    "image": "http://localhost:8000/images/imagesf392c87d-6357-435c-bfb7-609894ccd8af.jpg",
+    "status": "normal"
+  },
+  {
+    "id": "051803df-3675-460d-892e-2fb1de693ec1",
+    "title": "new product 2",
+    "description": "Готовые квартиры с ремонтом и мебелью",
+    "price": 29900,
+    "image": "http://localhost:8000/images/images54051484-eb99-4a1f-9b5e-1218958d86ea.jpeg",
+    "status": "normal"
+  },
+  {
+    "id": "ade4c3d3-bbf2-4a43-a237-ab174a4f96ed",
+    "title": "211321",
+    "description": "312312",
+    "price": 312312,
+    "image": null,
+    "status": "normal"
+  },
+  {
+    "id": "26a16571-a15a-4ffa-8e92-b6de4d482f46",
+    "title": "ARDENT",
+    "description": "хороший раб",
+    "price": 0,
+    "image": "http://localhost:8000/images/images1afca1f0-cb12-4f8a-9df9-bdb15d4535ea.jpg",
+    "status": "normal"
+  },
+  {
+    "id": "7a6f84b1-e3a4-49f3-9ead-794f66c9df2f",
+    "title": "Title",
+    "description": "",
+    "price": null,
+    "image": null,
+    "status": "normal"
+  },
+  {
+    "id": "d264e061-9c56-4fb2-ac4c-16dc89117d17",
+    "title": "Title",
+    "description": "title21",
+    "price": 123,
+    "image": "http://localhost:8000/images/imageseff9c8ad-8c1d-4d81-88e3-b38ebd6b4c88.jpg",
+    "status": "normal"
+  },
+  {
+    "id": "d8c90e10-6f53-4d3b-be7f-6e70ad4051cc",
+    "title": "title",
+    "description": "Готовые квартиры с ремонтом Готовые квартиры с ремонтом Готовые квартиры с ремонтом Готовые квартиры с ремонтом Готовые квартиры с ремонтом Готовые квартиры с ремонтом Готовые квартиры с ремонтом Готовые квартиры с ремонтом Готовые квартиры с ремонтом Готовые квартиры с ремонтом Готовые квартиры с ремонтом",
+    "price": 123,
+    "image": "http://localhost:8000/images/images1f66497b-2059-4b5f-808f-7ee97ad2e95e.jpg",
+    "status": "normal"
+  }
+]
